@@ -1,0 +1,7 @@
+{
+  "name": "Moon Star Builders",
+  "description": "A premium real estate platform for buying, selling, and renting properties across India, featuring advanced search, property galleries, and customer testimonials.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
